@@ -1,0 +1,16 @@
+{
+  "repo_notes": [
+    {
+      "content": "Fictional demo service (synthetic data, WMI ZZZ VINs). service-portal-bff is the backend-for-frontend of the dealer service portal: advisor session check (src/session.ts, jsonwebtoken, audience service-portal), vehicles and appointments scoped to the advisor's dealer (src/app.ts, src/data.ts), and diagnostic log downloads from var/logs/<VIN>/ (src/logs.ts). Owned by Retail & Service Experience (#retail-service-experience). TypeScript, Node 20, Fastify 5, Vitest; only smoke tests exist. Fleet inventory and the remediation process live in the Taher13/security-remediation control repo."
+    }
+  ],
+  "pages": [
+    {
+      "title": "What this service does and who calls it",
+      "purpose": "Explain the advisor session model and dealer scoping, every endpoint, where logs live, which downstream services it fronts (warranty-claims-svc, ota-campaign-api, diag-ingest-svc) and who calls it (the dealer portal web app), so a reviewer unfamiliar with the repo can judge a change.",
+      "page_notes": [
+        {"content": "Callers (fictional): the dealer service portal single-page app used by service advisors and managers."}
+      ]
+    }
+  ]
+}
