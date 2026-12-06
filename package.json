@@ -22,7 +22,7 @@
     "@types/jsonwebtoken": "8.5.9",
     "@types/node": "20.19.9",
     "typescript": "5.9.3",
-    "vitest": "3.2.7"
+    "vitest": "4.1.12"
   },
   "overrides": {
     "light-my-request": "6.6.0"
